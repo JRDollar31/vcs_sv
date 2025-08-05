@@ -1,0 +1,1 @@
+alias runtb='rm -rf ~/ws/* && cp -r /mnt/hgfs/virtual_share/ws/ws/* ~/ws/ && pushd ~/ws && vcs -sverilog -cxx=g++ `find . -regex ".*\.\(c\|sv\|h\|cpp\)"` -full64 && ./simv ; popd ;'
